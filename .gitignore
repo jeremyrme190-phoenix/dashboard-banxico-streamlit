@@ -1,0 +1,9 @@
+# Secretos: nunca se suben al repositorio
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
